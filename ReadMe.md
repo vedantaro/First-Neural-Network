@@ -88,7 +88,7 @@ At each iteration:
 
 > 🤔 I had to understand why **partial derivatives** are used instead of total derivatives, and how the **chain rule** helps in breaking down the gradient of the composite function (BCE nested within sigmoid). Still i didn't understood the complete Math.
 
-![Model Diagram](model.png)
+![Model Diagram](Model.png)
 
 ### User Input
 Now that we have updated weights and bias after training, we can enter our own inputs to see how the model performs. Although it's not the most advanced model, it still works reasonably well for basic predictions.
